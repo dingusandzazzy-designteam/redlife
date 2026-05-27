@@ -29,15 +29,56 @@
     }
   }
 
+  function setStatus(form, message, state) {
+    var status = form.querySelector(".form-status");
+    if (status) {
+      status.textContent = message || "";
+    }
+    form.classList.remove("is-loading", "is-success", "has-error");
+    if (state) {
+      form.classList.add(state);
+    }
+  }
+
+  function validate(form) {
+    var firstInvalid = null;
+    var inputs = form.querySelectorAll("input[required], input[type='email']");
+    inputs.forEach(function (input) {
+      var valid = input.checkValidity();
+      input.setAttribute("aria-invalid", valid ? "false" : "true");
+      if (!valid && !firstInvalid) firstInvalid = input;
+    });
+    return firstInvalid;
+  }
+
   document.querySelectorAll(".lead-form").forEach(function (form) {
     form.addEventListener("submit", function (event) {
       event.preventDefault();
-      trackLead();
-      form.classList.add("is-submitted");
-      var button = form.querySelector("button");
-      if (button) {
-        button.disabled = true;
+
+      var firstInvalid = validate(form);
+      if (firstInvalid) {
+        setStatus(form, "Please complete the highlighted fields.", "has-error");
+        firstInvalid.focus();
+        return;
       }
+
+      setStatus(form, "Sending your registration…", "is-loading");
+      var button = form.querySelector("button[type='submit']");
+      if (button) button.disabled = true;
+
+      window.setTimeout(function () {
+        trackLead();
+        form.classList.add("is-submitted");
+        setStatus(form, "You're in. Check your email for the link.", "is-success");
+      }, 600);
+    });
+
+    form.querySelectorAll("input").forEach(function (input) {
+      input.addEventListener("input", function () {
+        if (input.getAttribute("aria-invalid") === "true" && input.checkValidity()) {
+          input.setAttribute("aria-invalid", "false");
+        }
+      });
     });
   });
 })();

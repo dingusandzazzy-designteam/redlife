@@ -8,9 +8,12 @@
       name="description"
       content="Discover how many people are using red light therapy to support vitality, ease everyday discomfort, and encourage a more consistent wellness routine."
     >
+    <link rel="icon" type="image/svg+xml" href="assets/logos/Favicon/favicon.svg">
+    <link rel="icon" type="image/webp" sizes="32x32" href="assets/logos/Favicon/REDLIFE FAVICON-01.webp">
+    <link rel="apple-touch-icon" href="assets/logos/Favicon/REDLIFE FAVICON-01.webp">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@600;700;800;900&family=Noto+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@700;800&family=Noto+Sans:wght@400;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
     <script>
       window.REDLIFE_META_PIXEL_ID = "META_PIXEL_ID_PLACEHOLDER";
@@ -19,8 +22,8 @@
   </head>
   <body>
     <header class="site-header">
-      <a class="brand" href="#top">
-        <span class="brand-mark" aria-hidden="true"></span>
+      <a class="brand" href="#top" aria-label="RedLife — voltar ao topo">
+        <img class="brand-logo" src="assets/logos/RED LIFE LOGO RGB MONO 1920x1080.png" alt="RedLife" width="160" height="90" decoding="async">
       </a>
       <a class="header-cta" href="#register">Register for Free</a>
     </header>
@@ -35,16 +38,18 @@
             <a class="button primary" href="#register">Register for Free</a>
           </div>
 
+          <aside class="hero-conversion">
+            <div class="youtube-placeholder" aria-label="YouTube video placeholder">
+              <span class="play-button" aria-hidden="true"></span>
+            </div>
+          </aside>
+
           <div class="hero-media-wrap">
             <div class="hero-media">
               <picture>
                 <source media="(max-width: 640px)" srcset="assets/images/image_7.png">
                 <img src="assets/images/image_1.png" alt="" fetchpriority="high" decoding="async">
               </picture>
-              <div class="media-caption">
-                <span class="play-button" aria-hidden="true"></span>
-                <span>VIDEO PREVIEW</span>
-              </div>
             </div>
           </div>
         </div>
@@ -53,7 +58,7 @@
           <div class="strip-copy">
             <strong>Get Instant Access - It's Free</strong>
           </div>
-          <form class="lead-form">
+          <form class="lead-form" novalidate>
             <label>
               <span>First Name</span>
               <input name="firstName" type="text" autocomplete="given-name" required>
@@ -63,6 +68,7 @@
               <input name="email" type="email" autocomplete="email" required>
             </label>
             <button class="button primary" type="submit">Register for Free</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
           </form>
         </div>
       </section>
@@ -118,26 +124,25 @@
           </div>
         </div>
         <div class="container root-support">
-          <div class="wavelength-visual" aria-hidden="true"></div>
-          <div>
+          <div class="root-support-copy">
             <p>Specific red and near-infrared light therapies are gentle, non-invasive approaches designed to support the body. Many people use red light therapy as a wellness tool to complement their daily routines and encourage a healthy physical response. Backed by a growing body of research, this practical approach uses light to support the body's natural energy processes.</p>
-            <img class="product-detail-image" src="assets/images/image_3.png" alt="" loading="lazy" decoding="async">
           </div>
+          <img class="product-detail-image" src="assets/images/image_3.png" alt="" loading="lazy" decoding="async">
         </div>
       </section>
 
       <section class="learn-section section-pad" id="learn">
-        <div class="container">
+        <div class="container learn-layout">
           <div class="section-heading">
             <h2>What You'll Learn</h2>
           </div>
-          <ul class="lesson-list">
-            <li>Why non-invasive, cost-effective wellness modalities are gaining attention</li>
-            <li>What red light therapy is and the science behind it</li>
-            <li>How red light therapy may help support people experiencing discomfort, fatigue, and wellness challenges</li>
-            <li>How specialized wavelengths may provide targeted wellness benefits</li>
-            <li>How to support a healthy inflammatory response and natural energy</li>
-            <li>How to encourage your body's innate ability to recover and restore balance</li>
+          <ul class="lesson-list" aria-label="What You'll Learn">
+            <li><span aria-hidden="true">01</span><p>Why non-invasive, cost-effective wellness modalities are gaining attention</p></li>
+            <li><span aria-hidden="true">02</span><p>What red light therapy is and the science behind it</p></li>
+            <li><span aria-hidden="true">03</span><p>How red light therapy may help support people experiencing discomfort, fatigue, and wellness challenges</p></li>
+            <li><span aria-hidden="true">04</span><p>How specialized wavelengths may provide targeted wellness benefits</p></li>
+            <li><span aria-hidden="true">05</span><p>How to support a healthy inflammatory response and natural energy</p></li>
+            <li><span aria-hidden="true">06</span><p>How to encourage your body's innate ability to recover and restore balance</p></li>
           </ul>
         </div>
       </section>
@@ -145,13 +150,18 @@
       <section class="host-section section-pad">
         <div class="container host-layout">
           <div class="host-image">
-            <img src="assets/images/image_4.png" alt="" loading="lazy" decoding="async">
+            <img src="assets/images/image_4.png" alt="Jonathan Otto, pesquisador de saúde celular e jornalista investigativo" loading="lazy" decoding="async">
           </div>
           <div class="host-copy">
             <p class="eyebrow">Your Host</p>
             <h2>Practical Research for Supporting Daily Health</h2>
             <h3>Jonathan Otto</h3>
             <p class="role">CELLULAR HEALTH RESEARCHER & INVESTIGATIVE JOURNALIST</p>
+            <div class="host-chips" aria-label="Host focus areas">
+              <span>Research-led approach</span>
+              <span>Holistic wellness routines</span>
+              <span>Practical daily guidance</span>
+            </div>
             <p>Jonathan Otto has taken his research and practical experience and trained alongside holistic experts and wellness centers to help people find better daily routines. Growing up facing his own ongoing health challenges, extreme fatigue, and brain fog, Jonathan spent years uncovering root factors that many overlook. He's since dedicated his life to helping thousands of people support their well-being through a balanced, practical, and heavily researched approach.</p>
           </div>
         </div>
@@ -164,7 +174,6 @@
             <h2>Stay Until the End and Get Free Access to These Bonuses</h2>
             <p>Attend the full webinar, and you'll receive:</p>
             <p><strong>Bonus Masterclass & 2 Free Guides including:</strong></p>
-            <img class="bonus-image" src="assets/images/image_6.png" alt="" loading="lazy" decoding="async">
           </div>
           <div class="bonus-stack">
             <article>
@@ -176,9 +185,11 @@
             <article>
               <strong>Synergistic Wellness - Natural Supplements That May Complement Photobiomodulation</strong>
             </article>
-            <p>Plus, stay for the <strong>Live Q&A Session</strong> where you can ask your questions directly, explore these wellness topics further, and discover which red light therapy device may be the best fit for your goals.</p>
           </div>
         </div>
+        <aside class="container bonus-callout" aria-label="Live Q&A">
+          <p>Plus, stay for the <strong>Live Q&A Session</strong> where you can ask your questions directly, explore these wellness topics further, and discover which red light therapy device may be the best fit for your goals.</p>
+        </aside>
       </section>
 
       <section class="final-cta section-pad">
@@ -187,7 +198,7 @@
             <h2>Take the First Step Toward Supporting Your Health</h2>
             <p>This free training is available now, no waiting, no sales pitch.</p>
           </div>
-          <form class="lead-form final-form">
+          <form class="lead-form final-form" novalidate>
             <div class="strip-copy">
               <strong>Get Instant Access - It's Free</strong>
             </div>
@@ -200,9 +211,16 @@
               <input name="email" type="email" autocomplete="email" required>
             </label>
             <button class="button primary" type="submit">Claim My Free Spot Now</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
           </form>
         </div>
       </section>
     </main>
+    <footer class="site-footer">
+      <div class="container footer-layout">
+        <img class="footer-logo" src="assets/logos/RED LIFE LOGO RGB WHITE 1920x1080.png" alt="" width="160" height="90" loading="lazy" decoding="async">
+        <p>This content is for educational purposes only and is not intended to diagnose, treat, cure, or prevent any disease. Individual results may vary.</p>
+      </div>
+    </footer>
   </body>
 </html>

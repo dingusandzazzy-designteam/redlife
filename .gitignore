@@ -5,6 +5,7 @@ prompts/
 # Codex/agent skills and local tools
 .agents/
 .codex/
+.impeccable/
 .tools/
 codex-skills/
 
