@@ -1,0 +1,27 @@
+# Local working documents and prompts
+documents/
+prompts/
+
+# Codex/agent skills and local tools
+.agents/
+.codex/
+.tools/
+codex-skills/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Dependency/build artifacts if added later
+node_modules/
+dist/
+build/
+.cache/
+
+# Keep only the static site files tracked:
+# - index.html
+# - styles.css
+# - script.js
+# - assets/images/**
