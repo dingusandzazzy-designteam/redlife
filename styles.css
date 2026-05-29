@@ -879,6 +879,7 @@ input:focus {
   .editorial-grid,
   .split-layout,
   .root-support,
+  .learn-layout,
   .host-layout,
   .bonus-layout,
   .final-layout {
@@ -891,6 +892,17 @@ input:focus {
 
   .hero-content {
     max-width: 760px;
+  }
+
+  /* Stacked single-column grid: stop the video placeholder's
+     min-height + aspect-ratio from forcing a ~569px min-width
+     that overflows (and gets clipped by .hero { overflow: hidden }). */
+  .hero-layout > * {
+    min-width: 0;
+  }
+
+  .youtube-placeholder {
+    min-height: 0;
   }
 
   .registration-strip,
